@@ -163,8 +163,10 @@ runtime/               local mutable state; never a source artifact
 
 ## Project status
 
-This repository is private and under active beta development. It does not currently declare an open-source license. Absence of a license means no reuse permission is granted outside the repository owner's explicit authorization.
+This public documentation covers the engineering beta. It does not currently declare an open-source license. Absence of a license means no reuse permission is granted outside the repository owner's explicit authorization.
 
 ## Components and acknowledgments
 
 This repository contains documentation and a self-contained presentation. For the application, see [Wardrobe](https://github.com/edwin0912-00/wardrobe-web2). Its server uses Fastify and Ajv (MIT), sharp (Apache-2.0) and libvips (LGPL). The browser uses Alex Corvi’s heic2any (MIT) with libheif (LGPL), and the fal.ai JavaScript client (MIT). Microsoft Playwright (Apache-2.0) supports browser checks. Hosted generation services and input photographs have separate terms.
+
+[fal.ai client license](docs/fal-client-LICENSE.txt) · [heic2any license](docs/heic2any-LICENSE.txt). The embedded HEIC decoder has separate LGPL terms. Confirm the exact build and matching sources before repackaging it.
